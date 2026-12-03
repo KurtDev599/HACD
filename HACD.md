@@ -4,7 +4,7 @@
 
 **Human-led Agent Collaborative Development**  
 인간 주도형 AI 에이전트 협업 개발 방법론  
-작성자: 김성욱 | Version 1.0 | 2026-12-03
+작성자: 김성욱 | Version 1.1 | 2026-12-03
 
 `Human-led` · `Design-first` · `Iterative` · `Validation-driven`
 
